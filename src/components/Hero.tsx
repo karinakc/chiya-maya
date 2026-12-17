@@ -174,11 +174,11 @@ export default function Hero() {
             Kathmandu · Three tea houses · One shared love
           </p>
 
-          <div className="font-deva font-semibold leading-[1.08] tracking-[-0.025em]" aria-hidden="true">
+          <div className="font-deva font-bold leading-[1.02] tracking-[-0.015em]" aria-hidden="true">
             <span className="block overflow-hidden py-1">
               <span
                 data-hero-line
-                className="block text-[clamp(3.75rem,11vw,5.4rem)] sm:text-[clamp(4.25rem,9vw,6.4rem)]"
+                className="block text-[clamp(4rem,11.5vw,5.75rem)] sm:text-[clamp(4.5rem,9.5vw,6.75rem)]"
               >
                 चिया त
               </span>
@@ -186,7 +186,7 @@ export default function Hero() {
             <span className="block overflow-hidden py-1">
               <span
                 data-hero-line
-                className="block text-[clamp(3.75rem,11vw,5.4rem)] sm:text-[clamp(4.25rem,9vw,6.4rem)]"
+                className="block text-[clamp(4rem,11.5vw,5.75rem)] sm:text-[clamp(4.5rem,9.5vw,6.75rem)]"
               >
                 माया हो<span className="text-mustard">।</span>
               </span>

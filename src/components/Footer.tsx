@@ -22,7 +22,7 @@ export default function Footer() {
             <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-cream/70">
               Visit us — हाम्रा पसलहरू
             </p>
-            <p className="mt-4 font-deva text-[clamp(2.6rem,6vw,4.6rem)] leading-[1.05]">
+            <p className="mt-4 font-deva text-[clamp(2.8rem,6.4vw,4.9rem)] font-bold leading-[1.02] tracking-[-0.01em]">
               धन्यवाद।
             </p>
             <p className="mt-2 font-display text-xl italic text-cream/80">

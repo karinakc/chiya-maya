@@ -11,9 +11,17 @@
 
   --font-display: 'Fraunces', ui-serif, Georgia, serif;
   --font-body: 'Nunito', ui-sans-serif, system-ui, sans-serif;
-  --font-deva: 'Tiro Devanagari Hindi', 'Noto Serif Devanagari', serif;
+  --font-deva: 'Kalam', 'Noto Sans Devanagari', ui-sans-serif, sans-serif;
 
   --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer utilities {
+  /* Kalam is the closest available approximation of the logo's hand-drawn
+     Devanagari. Avoid synthetic weights so its rounded strokes stay intact. */
+  .font-deva {
+    font-synthesis: none;
+  }
 }
 
 @layer base {

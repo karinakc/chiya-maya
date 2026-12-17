@@ -108,7 +108,7 @@ export default function Story() {
               data-reveal
               className="mt-6 border-l-2 border-mustard pl-6"
             >
-              <p className="font-deva text-3xl leading-snug sm:text-4xl">
+              <p className="font-deva text-[2.15rem] font-bold leading-[1.08] tracking-[-0.01em] sm:text-[2.65rem]">
                 {brand.taglineNepali}
               </p>
               <p className="mt-2 max-w-sm text-sm leading-relaxed text-charcoal/85">
